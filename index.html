@@ -220,7 +220,7 @@
   <svg class="ring" viewBox="0 0 240 240">
     <circle class="ring-track" cx="120" cy="120" r="108"/>
     <circle class="ring-progress" id="ring" cx="120" cy="120" r="108"
-      stroke-dasharray="678.6" stroke-dashoffset="0"/>
+      stroke-dashoffset="0"/>
   </svg>
   <div class="ring-center">
     <div id="display">25:00</div>
@@ -229,8 +229,8 @@
 </div>
 
 <div class="controls">
-  <button id="btn-start">▶ スタート</button>
-  <button id="btn-reset">↺ リセット</button>
+  <button type="button" id="btn-start">▶ スタート</button>
+  <button type="button" id="btn-reset">↺ リセット</button>
 </div>
 
 <div class="sessions">
@@ -429,6 +429,7 @@ el.btnReset.addEventListener('click', resetTimer);
 });
 
 // Init
+el.ring.style.strokeDasharray = CIRCUMFERENCE;
 setAccent(MODE_CONFIG.work.color);
 initTimer();
 render();
